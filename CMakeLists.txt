@@ -1,7 +1,5 @@
+cmake_minimum_required(VERSION 3.10)
 PROJECT(ugv_nav4d)
-cmake_minimum_required(VERSION 2.6)
-set(CMAKE_CXX_STANDARD 14)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 if(ENABLE_DEBUG_DRAWINGS)
     message(STATUS "ENABLE_DEBUG_DRAWINGS is defined with value: ${ENABLE_DEBUG_DRAWINGS}")
